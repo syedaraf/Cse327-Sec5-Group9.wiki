@@ -1,20 +1,19 @@
-Date/Location: 26-07-2020, Google Meet.
-Attendees: Tanvir(TR), Sumon(SN), Jishan(JH), Rifat(RF).
-Start Time: 9:05 pm.
-End Time: 9:30 pm.
+<h1 align="center"><b><i><u>Meeting Minute</b></i></u></h1>Date/
+Location: 24-07-2021, Google Meet.
+Attendees: Araf(A), Rumi(R), Istiaque(I)
+Start Time: 11:00 pm
+End Time: 12:15 am
 
 Decisions:
 We need to create Trello, Slack, Github account as well as Trello board, slack workspace, Github repository.
 We will write SRS in Docx file and one individual will implement in HTML format.
-Actions:
-Create Trello Board, Github Repository, Slcak Workspace.
-SRS chapter 1 (docx file)
-SRS chapter 2 (docx file)
-SRS chapter 3 (docx file)
-SRS in HTML (HTML file)
-Action	Allocated Team Member(s)	Deadline
-Action-1	SN	28-07-2020
-Action-2	SN	28-07-2020
-Action-3	JH,RF	28-07-2020
-Action-4	TR	28-07-2020
-Action-5	TR	29-07-2020
+
+Actions-
+* 1. Create Trello 
+* 2. Create GitHub 
+* 3. Creat Slack
+
+Action Allocated team member(s) deadline-
+Action-1 (R) 14/07/2021
+Action-2 (A) 24/7/2021
+Action-3 (I) 24/7/2021
