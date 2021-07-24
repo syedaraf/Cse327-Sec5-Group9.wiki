@@ -56,8 +56,9 @@ Diverse organization program for the chiefs are accessible out there yet there a
 There are three classes for customers. The features will change dependent upon your customer type. People will really need to play out a certain tasks in a class which may not be significant for various groupings.
 1. Admin: Administrator can make a customer profile of subject matter experts. They will be liable for checking approaching courses of action. They will have the principle exercises. Various huge things will depend upon their movement. 
 
-2. Patient: Patients are common customers like us. Patient need to make a record and Patient will really need to examine available subject matter experts and solicitation plans. We can similarly check our previous history. The patient's value is confined ward on their need. They may have the choice to change their own information and various things. Obviously, they can look for their optimal experts to request a course of action. 
-<b>3.Doctor: Doctors can check courses of action. Likewise, Doctor can revive their profile and can check course of action history. This will unmistakably diminish the obligation of trained professionals and they can offer suitable chance to patients.
+2. Patient: Patients are common customers like us. Patient need to make a record and Patient will really need to examine available subject matter experts and solicitation plans. We can similarly check our previous history. The patient's value is confined ward on their need. They may have the choice to change their own information and various things. Obviously, they can look for their optimal experts to request a course of action.
+ 
+3.Doctor: Doctors can check courses of action. Likewise, Doctor can revive their profile and can check course of action history. This will unmistakably diminish the obligation of trained professionals and they can offer suitable chance to patients.
 
 <b>Patients Features-</b>
 Signup-.
