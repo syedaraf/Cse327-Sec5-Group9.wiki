@@ -2,19 +2,19 @@
 
 <br>Chapter 1: Introduction </br>
 <br>Abstract . . . . . . . . . . </br>
-Motivation . . . . . . . . . . 
-Chapter 2: Background Study 
-Chapter 3: Methodology  
-User Groups…………
-Patients Features…………
-Admin Features………….
-Doctor Features………….
-Chapter 4: Contribution
-Work plan…………
+<br>Motivation . . . . . . . . . . </br> 
+<br>Chapter 2: Background Study </br> 
+<br>Chapter 3: Methodology   </br>
+<br>User Groups………… </br>
+<br>Patients Features………… </br>
+<br>Admin Features…………. </br>
+<br>Doctor Features…………. </br>
+<br>Chapter 4: Contribution </br>
+<br>Work plan………… </br>
 
-Chapter 5: Importance
-Chapter 6: Conclusion
-Discussion. . . . . . . . . . 
+<br>Chapter 5: Importance </br>
+<br>Chapter 6: Conclusion </br>
+<br>Discussion. . . . . . . . . .  </br>
 
 
 
