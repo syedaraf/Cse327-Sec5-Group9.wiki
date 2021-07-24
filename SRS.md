@@ -54,17 +54,16 @@ Diverse organization program for the chiefs are accessible out there yet there a
 
 <b>Groups-</b>
 There are three classes for customers. The features will change dependent upon your customer type. People will really need to play out a certain tasks in a class which may not be significant for various groupings.
-<b>1. Admin:</b> Administrator can make a customer profile of subject matter experts. They will be liable for checking approaching courses of action. They will have the principle exercises. Various huge things will depend upon their movement. 
+1. Admin: Administrator can make a customer profile of subject matter experts. They will be liable for checking approaching courses of action. They will have the principle exercises. Various huge things will depend upon their movement. 
 
 2. Patient: Patients are common customers like us. Patient need to make a record and Patient will really need to examine available subject matter experts and solicitation plans. We can similarly check our previous history. The patient's value is confined ward on their need. They may have the choice to change their own information and various things. Obviously, they can look for their optimal experts to request a course of action. 
+<b>3.Doctor: Doctors can check courses of action. Likewise, Doctor can revive their profile and can check course of action history. This will unmistakably diminish the obligation of trained professionals and they can offer suitable chance to patients.
 
-3.Doctor: Doctors can check courses of action. Likewise, Doctor can revive their profile and can check course of action history. This will unmistakably diminish the obligation of trained professionals and they can offer suitable chance to patients.
-
-Patients Features-
+<b>Patients Features-</b>
 Signup-.
 Patient will pursue the record and after join they can sign in and can take arrangement to the specialist. At the point when patient pursue subtleties ,they need to add their name, sexual orientation, address, set client name and secret key lastly take email. Email is the following key for the client. It has been appointed as the essential key. The obligation of the executives is in every case high. They need to ensure that they enter the each field accurately so the patient doesn't stumble into any difficulty. In the event that they commit any error, it will turn out to be difficult for us to arrive at our objective. They should be careful exceptionally while embeddings email. The email number has other significance as it will be the character of the relative multitude of clients related with the framework.
 
-Personal details of Patient- 
+<b>Personal details of Patient- </b>
 In the wake of signing in patients will see a short depiction of themselves. There will seem their name, sex, address, username and secret word. Each and every significant steps which is essential will be there for them. This is only the profile page for a patient. They don't numerous moves to make from here however they can check and change their data in this page.
 
 Appointment History- 
@@ -74,7 +73,7 @@ Book appointment- Patient can physically set an arrangement to Doctor. They shou
 
 
 
-Admin Features:
+<b>Admin Features:</b>
 Login
 Add Doctor-
 This is another significant obligation regarding the administration. They need to add specialist account in subtleties. There is different things for a specialist. Under close to home subtleties, specialist data and settings, there are a few subtleties for the specialist to be added. After fruitful addition of a specialist the administration can relegate them patients and designate them for demands. Each one of those data from each tab should be embedded cautiously as it will appear with the specialists subtleties. Assuming they embed less data, the patients won't see all data of the specialist. This can prompt a circumstance where the framework may not give the guaranteed advantage to us. So the administrator should be cautious about this.
@@ -83,7 +82,7 @@ This is another significant obligation regarding the administration. They need t
 Admin Manage Appointment of Patient- This is another vital duty regarding the Admin to check arrangements. Patients can demand for an arrangement structure home yet to get that arrangement the board needs to support it.
 
 
-Doctor Feature:
+<b>Doctor Feature:</b>
 Patient History- Another vital element for a specialist. They can check their arrangements rundown of patients those are choose to them.
 
 
@@ -96,8 +95,9 @@ Personal details- In the wake of signing in Doctor will see a short depiction of
 
 Contribution
 
-Md Omar Hasan Rumi	Istiaque Ahmed	Syed Araf Hossain
-(Font Page, Patient Sign-up, Admin Sign-up , Doctor Signup)Using Html and php, Admin Login(Dashboard)	(Contact Part, Service Part, Success Part)Using Html and php, Patients login Part (Dashboard)	(Admin Login, Doctor Login, Patients Login, Contact Us)Using Html and php, Doctor Login(Dashboard)
+<b>Md Omar Hasan Rumi-</b> (Font Page, Patient Sign-up, Admin Sign-up , Doctor Signup)Using Html and php, Admin Login(Dashboard)
+<b>Istiaque Ahmed-</b> (Font Page, Patient Sign-up, Admin Sign-up , Doctor Signup)Using Html and php, Admin Login(Dashboard)	(Contact Part, Service Part, Success Part)Using Html and php, Patients login Part (Dashboard)
+<b>Syed Araf Hossain-</b> (Admin Login, Doctor Login, Patients Login, Contact Us)Using Html and php, Doctor Login(Dashboard)
 		
 		
 
@@ -107,7 +107,7 @@ Md Omar Hasan Rumi	Istiaque Ahmed	Syed Araf Hossain
 
 
 
-Importance
+                                                                     <b>Importance</b>
 A patient should believe in the fitness of their doctor and should feel that they can trust in the person in question. For most doctors, the foundation of good compatibility with a patient is significant. Some clinical strengths, for example, psychiatry and family medication, accentuate the doctor patient relationship more than others, like pathology or radiology. 
 
 The nature of the patient–doctor relationship is critical to the two players. The better the relationship as far as common regard, information, trust, shared qualities and points of view about illness and life, and time accessible, the better will be the sum and nature of data about the patient's sickness moved in the two ways, improving precision of analysis and expanding the patient's information about the infection. Where such a relationship is poor the doctor's capacity to make a full evaluation is undermined and the patient is bound to doubt the finding and proposed therapy, making diminished consistence really follow the clinical counsel. In these conditions and furthermore in situations where there is certifiable dissimilarity of clinical feelings, a second assessment from another doctor might be looked for or the patient may decide to go to another doctor. Furthermore, the advantages of any self-influenced consequence are additionally founded on the patient's abstract appraisal (cognizant or unaware of) the doctor's believability. 
@@ -127,7 +127,7 @@ understudies acceptable behavior during bedside or how to keep an eye on the con
 
 
 
-Conclusion
+                                                                   <b>Conclusion</b>
 This was an eminent dare to manage and We have taken in a huge load of things to complete this endeavor. A huge load of notable idea and a couple of issues that may happen to a system like this is clear for us now. We will not ensure that this program offers you 100% helpfulness. It has amazing features nonetheless while working we have figured out how we can make this more worthwhile for us. We have liked this errand and we need to keep on working on it to give it a prevalent shape. We acknowledge that we can do make this unmistakable to such an extent that people will love the last yield. Our ingenuity makes us not exactly equivalent to every single species on this planet. We collect gadgets and machines to simplify our lives and more pleasant. This has begun at an early age and starting now and into the foreseeable future we have assembled continually or plan new things. In light of this creative mind, our planet has become very something altogether surprising from our ancestors cultivated. Computerized reasoning – man-made intellectual prowess is an old thought anyway our current philosophy has taken it to a substitute height. We have had the alternative to create things that have changed the entire considering measure human advancement. Clinical development has in like manner improved close by various spaces of science. At the point when people used to fail miserably of different ailments yet we have crushed those by our movement in various regions. We are presently prepared to perform an operation that people couldn't consider 10 years earlier. Computerization in the clinical territory is still exceptionally new anyway the request is for how long this will remain new. Investigates are advancing to perform end and embrace drug for people without a trained professional. Clearly, there are experts for the executives. We are building sharp contraptions to take things to another stature. This undertaking is somewhat advance towards the tremendous possible results that science and PCs can make to the clinical region. We have different strategies for new things. A couple of gatherings jump towards new things while others essentially sit back. This has been the circumstance for people and it will continue. However, new instruments are coming every now and then. Science will keep on its journey in this manner will our human culture. We are happy to be a piece of this work and merry that sooner or later this will be the reality of your center insight.
 
 
