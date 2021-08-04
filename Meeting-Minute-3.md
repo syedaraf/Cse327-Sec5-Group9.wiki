@@ -3,7 +3,7 @@
 <b>Date/Location: 04-08-2021, Google Meet.</b><br>
 <b>Attendees</b>: Araf(A), Rumi(R), Istiaque(I)</b><br>
 <b>Start Time</b>: 11:00<br>
-<b>End Time</b>: 1:00<br>
+<b>End Time</b>: 1:30<br>
 
 <b>Decisions</b>:<br>
 <b>• We need to make a use case diagram.</b><br>
@@ -13,6 +13,12 @@
 <b>• We need to make a Database schema.</b><br>
 
 <b>Actions:</b><br>
-<b>One or two members will work on use case diagram.</b><br>
-<b>One or two members will work on user interface.</b><br>
-<b>One or two members will do Database schema.</b><br>
+<b>1. Every member will work on use case diagram.</b><br>
+<b>2. Every member will work on user interface.</b><br>
+<b>3. Every member will do Database schema.</b><br>
+
+
+<b>Action	     Allocated Team Member(s)	Deadline</b><br>
+<b>Action-1	      A, I, R	        17-08-2020</b><br>
+<b>Action-2	      A, I, R	        17-08-2020</b><br>
+<b>Action-3	      A, I, R	        17-08-2020</b><br>
