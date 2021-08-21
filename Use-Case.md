@@ -1,1 +1,1 @@
-https://github.com/syedaraf/Cse327-Sec5-Group9/blob/main/239153246_536007034293783_2538137387537894189_n.png
+![](https://github.com/syedaraf/Cse327-Sec5-Group9/blob/main/239153246_536007034293783_2538137387537894189_n.png)
