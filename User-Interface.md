@@ -1,1 +1,1 @@
-https://files.slack.com/files-pri/T0290116Y7P-F02AKQ0JZ3K/228955388_525357302123720_8459053647259415916_n.png
+![](https://github.com/syedaraf/Cse327-Sec5-Group9/blob/Project/UI.png)
